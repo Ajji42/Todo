@@ -61,7 +61,7 @@ function saveCacheToStorage(cache) {
 
 
 
-// --- API handling ---
+// --- API helpers ---
 
 async function apiFetchTodos(limit, skip) {
 
